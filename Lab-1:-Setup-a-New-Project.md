@@ -49,7 +49,7 @@ On your terminal/command line, please execute:
 $ ng build --prod --output-path dist-sw
 ```
 
-Next, compare the build outputs found in the folders `dist-sw` and `dist` from the previous run. Can you spot any new files in `dist-sw`?
+Next, compare the build outputs found in the folders `dist-sw` and `dist/client` from the previous run. Can you spot any new files in `dist-sw`?
 
 # 5. Verify
 You can now start the sample application by running `npm run start-prod`.
