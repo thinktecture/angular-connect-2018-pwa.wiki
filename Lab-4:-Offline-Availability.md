@@ -13,7 +13,7 @@ $ git checkout workshop/lab4
 ```
 
 # 2. Extend the Database Service
-Navigate to `client/src/modules/shared/services/base/todo.service.ts`. This service requires an instance of `DatabaseService`, which is our wrapper for Dexie. It’s the interface which the application uses to access to-do list data from the database and store entries from the API.
+Navigate to `client/src/modules/shared/services/todo.service.ts`. This service requires an instance of `DatabaseService`, which is our wrapper for Dexie. It’s the interface which the application uses to access to-do list data from the database and store entries from the API.
 
 Please implement the following functions of the `TodoService`. You can refer to the [Dexie.js Table documentation](http://dexie.org/docs/Table/Table) where necessary.
 
