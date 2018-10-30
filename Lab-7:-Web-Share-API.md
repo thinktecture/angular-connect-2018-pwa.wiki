@@ -3,7 +3,7 @@ But following the principle of progressive enhancements, in this lab we will als
 
 # 1. Switch Branch
 
-Please run the following commands on your command line, e.g. in the root `basta-2018-pwa-workshop` root folder:
+Please run the following commands on your command line, e.g. in the root `angular-connect-2018-pwa` root folder:
 
 ```
 $ git reset --hard
