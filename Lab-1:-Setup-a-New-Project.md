@@ -23,7 +23,7 @@ $ npm install
 $ ng build
 ```
 
-Which files are created in the `client/dist` folder? Remember what you see :wink:
+Which files are created in the `dist/client` folder? Remember what you see :wink:
 
 # 3. Configure Angular Service Worker
 
