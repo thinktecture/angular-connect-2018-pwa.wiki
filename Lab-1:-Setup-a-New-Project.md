@@ -20,7 +20,7 @@ Progressive Web Apps build on a concept called Service Worker. It’s important 
 ```
 $ cd client
 $ npm install
-$ ng build
+$ npx ng build
 ```
 
 Which files are created in the `dist` folder? Remember what you see :wink:
@@ -30,7 +30,7 @@ Which files are created in the `dist` folder? Remember what you see :wink:
 Now, we want to configure our project to use the Angular Service Worker. In order to do so, you’ll first have to install the `@angular/pwa` package. This is _not_ a part of a standard Angular CLI installation. You have to do this in your `client` folder.
 
 ```
-$ ng add @angular/pwa
+$ npx ng add @angular/pwa
 ```
 
 Which files have been added/changed?
@@ -46,7 +46,7 @@ You can exit the diff by pressing colon (`:`), `q`, and `Return`.
 On your terminal/command line, please execute:
 
 ```
-$ ng build --prod --output-path dist-sw
+$ npx ng build --prod --output-path dist-sw
 ```
 
 Next, compare the build outputs found in the folders `dist-sw` and `dist` from the previous run. Can you spot any new files in `dist-sw`?
