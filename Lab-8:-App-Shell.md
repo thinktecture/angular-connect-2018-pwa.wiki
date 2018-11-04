@@ -40,7 +40,7 @@ In `dist/index.html`, you should see the following content of `app-root`:
 Next, we’d like to generate the app shell. Fortunately, the Angular CLI has a schematic for this task. Please run on your console:
 
 ```
-$ ng g appShell --client-project=sample-app --universal-project=server-app
+$ npx ng g appShell --client-project=sample-app --universal-project=server-app
 ```
 
 # 5. Adjustments
