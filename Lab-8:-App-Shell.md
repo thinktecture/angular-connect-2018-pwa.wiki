@@ -65,7 +65,7 @@ And line 17 to:
 Now let’s run the App Shell generation by executing the following command:
 
 ```
-$ ng run sample-app:app-shell
+$ npx ng run sample-app:app-shell
 ```
 
 # 7. Inspect updated index.html
