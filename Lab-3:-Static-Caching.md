@@ -8,6 +8,8 @@ Please run the following commands on your command line, e.g. in the root `angula
 $ git reset --hard
 $ git clean -df
 $ git checkout workshop/lab3
+$ cd client
+$ npm install
 ```
 
 # 2. Visiting ngsw-config.json
